@@ -1,13 +1,12 @@
 {
-  "version": "9.0.1",
+  "version": "9.1",
   "base": "8.4",
   "patch": "https://github.com/fouretbaumiermatheo-ship-it/operation-zero/releases/download/v7/OperationZero_patch.pck",
-  "size": 18947724,
+  "size": 19000080,
   "notes": [
-    "L'écran de fin de niveau est de nouveau bien rangé (rang, score, crédits, boutons)",
-    "Bouton RÉINITIALISER LA SAUVEGARDE (3 confirmations, tes amis sont gardés)",
-    "3 nouveaux robots jouables : FALCON, BASTION et NOVA",
-    "Chaque niveau terminé se rejoue 3 fois, ensuite il est bloqué"
+    "Vrais comptes : nom d'utilisateur et mot de passe",
+    "Boîte aux lettres en haut à droite : messages et signalements",
+    "Un donjon de 20 vagues toutes les 3 heures, seul ou avec des amis"
   ],
   "site": "https://gleaming-flan-af46b7.netlify.app"
 }
