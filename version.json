@@ -1,12 +1,12 @@
 {
-  "version": "9.1",
+  "version": "9.2",
   "base": "8.4",
   "patch": "https://github.com/fouretbaumiermatheo-ship-it/operation-zero/releases/download/v7/OperationZero_patch.pck",
-  "size": 19000080,
+  "size": 19026096,
   "notes": [
-    "Vrais comptes : nom d'utilisateur et mot de passe",
-    "Boîte aux lettres en haut à droite : messages et signalements",
-    "Un donjon de 20 vagues toutes les 3 heures, seul ou avec des amis"
+    "Niveau de joueur de 1 à 50 avec de l'XP et des crédits à chaque niveau",
+    "Un grade tous les 5 niveaux, de Recrue à Mythe",
+    "Chaque grade débloque une peinture pour ton robot"
   ],
   "site": "https://gleaming-flan-af46b7.netlify.app"
 }
